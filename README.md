@@ -1,2 +1,0 @@
-# STUDIO
-Game Studio
